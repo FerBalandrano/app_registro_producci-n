@@ -8,3 +8,13 @@ Esto genera que los datos generados pueden tener errores de dedo, puedan ser mod
 
 ## Solución
 Este proyecto busca estandarizar una forma de registro de mediciones variables, con control de validación de datos (los datos ingresados deben cumplir con un formato o restricción para eliminar posibilidades de errores de dedo.
+
+
+## Si deseas ayudar a mejorar este proyecto, puedes hacerlo así:
+
+1. Clonar: git clone https://github.com/FerBalandrano/app_registro_producci-n.git
+2. Crear Branch: Crea una rama para tu mejora: git checkout -b feature/mejora.
+3. Hacer Commit: Realiza tus cambios y haz commit con mensajes claros.
+4. Push: Sube tu rama: git push origin feature/mejora.
+5. Pull Request: Envía el PR hacia la rama develop para revisión.
+6. Merge: Una vez aprobado y pasadas las pruebas, realizaré el merge a la rama principal.
